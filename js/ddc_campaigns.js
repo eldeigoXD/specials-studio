@@ -1915,9 +1915,9 @@
 
         const preview = document.createElement('div');
         preview.className = 'alert-preview-well';
-        if (asset && (asset.thumbUrl || asset.objectUrl)) {
+        if (asset && (asset.cdnUrl || asset.objectUrl || asset.thumbUrl)) {
           const img = document.createElement('img');
-          img.src = asset.thumbUrl || asset.objectUrl;
+          img.src = asset.cdnUrl || asset.objectUrl || asset.thumbUrl;
           img.alt = asset.name;
           preview.appendChild(img);
 
