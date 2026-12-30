@@ -1,0 +1,9 @@
+{
+  "name": "specials-image-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone 100% client-side Automotive Specials Image Resizer (Contain + Blur/Color, Direct Stretch, Interactive Crop, Batch ZIP).",
+  "scripts": {
+    "start": "npx serve ."
+  }
+}
